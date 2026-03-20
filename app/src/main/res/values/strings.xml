@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Communication Dynamics</string>
+    <string name="hint_thread">Paste one message per line using Speaker: message</string>
+    <string name="analyze">Analyze Conversation</string>
+    <string name="sample_thread">A: Can we talk? I need clarity.&#10;B: k&#10;A: That felt dismissive. Are we okay?&#10;B: K.&#10;A: Please don't shut me out.</string>
+</resources>
